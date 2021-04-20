@@ -17,7 +17,7 @@
 * When a user clicks on a photo on the explore page, the user is redirected a modal containing that image tile, the user's handle, and like, comment, share, follow and save buttons.
 
 ## 5. Profile Page
-* When a user navigates to their own profile page
+* When a user navigates to their own profile page they can view the amount of posts they have, how many followers they have, how many people they are following, their bio, and their posts. 
 
 
 Bonus: direct messaging
