@@ -1,7 +1,7 @@
 # Users
 
 * As an unregisters and unauthorized users, I want to be able to sign-up for the website via a sign-up form.
-  * When I am on the /users/signup page:
+  * When I am on the /user/signup:
     * I would like to be able to enter my email, username, and password on a clearly laid out form.
     * I would like the website to login me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality. 
@@ -11,10 +11,10 @@
 
 ###  Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a login form.
-  * When I'm on the /users/login page:
+  * When I'm on the home page:
     * I would like to be able to enter my email or username and password on a clearly laid out form.
     * I would like the website to log me in and redirect to the homepage upon successful completion of the login form.
-      * So that I can seamlessly access the site's functionality
+      * So that I can seamlessly access the site
 * When I enter invalid data on the log-up form:
   * I would like the website to inform me the login failed, and reset the form.
     * So that a malicious user does not receive verification that an account exists with the entered username or email. 
@@ -31,3 +31,20 @@ pages to allow me to visit the site as a guest without signing up or logging in.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying the homepage.
       * So that I can easily log out to keep my information secure.
+
+# Images
+
+### Upload Images
+* As a logged in user, I want to be able to upload one image at a time.
+  * I would like to include a caption with my images.
+
+### Delete Images
+* As a logged in user, I want to be able to delete my images.
+
+### Like and comment on images
+* As a logged in user, I want to be able to like and comment on all images.
+  * I want to be able to delete my own comments.
+  * I want to be able to unlike images I have liked.
+
+### Save Images
+* As a logged in user, I want to be able to save images
