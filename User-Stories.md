@@ -47,4 +47,18 @@ pages to allow me to visit the site as a guest without signing up or logging in.
   * I want to be able to unlike images I have liked.
 
 ### Save Images
-* As a logged in user, I want to be able to save images
+* As a logged in user, I want to be able to save image
+
+
+# Follow Users
+
+* As a logged-in user
+  * I want to be able to click a follow button and follow users that I am interested in so that user's content will populate the feed
+  * I want to be able to unfollow users by clicking unfollow button
+
+# Search
+
+ * As a logged-in user
+   * I can search by other user's handles (username)
+ 
+
