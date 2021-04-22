@@ -1,4 +1,7 @@
-[Database Diagram](https://app.quickdatabasediagrams.com/#/d/Mcr0il)#Users
+[Database Diagram](https://app.quickdatabasediagrams.com/#/d/Mcr0il)
+
+
+#Users
 
 #Followers
 
