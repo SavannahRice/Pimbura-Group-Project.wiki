@@ -33,8 +33,6 @@
 | userId      | Integer   | not null, foreign key |
 | postId      | Integer   | index , foreign key |
 | commentId   | Integer   | index, foreign key |
-| created_at  | Datetime  | not null |
-| updated_at  | Datetime  | not null |
   * `userId` references `users` table
   * `postId` references `posts` table
   * `commentId` references `comments` table
