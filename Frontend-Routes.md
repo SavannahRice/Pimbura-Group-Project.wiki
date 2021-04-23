@@ -1,30 +1,29 @@
-# Home Page /
+# Home Page `/`
 
 This page displays a login modal if the user is not logged in. Otherwise, this page will display the logged in user's photo feed. 
+  * `GET /`
 
-* GET /
-
-# Login /login
+# `/login`
 This page displays a log in form
-*  GET /login
-* POST /login
+  * `GET /login`
+  * `POST /login`
 
-# Signup /signup
+# `/signup`
 This page displays a signup form
-*  GET /signup
-*  POST /signup 
+  *  `GET /signup`
+  *  `POST /signup` 
 
-# Posts
-*  POST /images
-*  GET /images/:id
-*  PATCH /images/:id
-*  DELETE /images/:id
+# `/images`
+  *  `POST /images`
+  *  `GET /images/:id`
+  *  `PATCH /images/:id`
+  *  `DELETE /images/:id`
 
 # Profile
-*  GET /profile/:userId
+  *  `GET /profile/:userId`
 
 # Explore
-*  GET /explore
+  *  `GET /explore`
 
 # Message 
 *  GET /chat
