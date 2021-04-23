@@ -34,6 +34,18 @@
   * `userId` references `users` table
   * `postId` references `posts` table
 
+# Comments
+| Column name | Data type | Details |
+| ----------- | --------- | ------- |
+| id          | Integer   | not null, primary key |
+| postId      | Integer   | not null , foreign key |
+| userId      | Integer   | not null, foreign key |
+| comment     | String    | not null |
+| created_at  | Datetime  | not null |
+| updated_at  | Datetime  | not null |
+  * `userId` references `users` table
+  * `postId` references `posts` table
+
 
 
 
