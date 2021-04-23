@@ -9,7 +9,7 @@
 | email       | String    | not null, index, unique |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-
+  * index on `email, unique: true`
 
 
 # `Posts`
