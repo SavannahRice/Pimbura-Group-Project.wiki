@@ -10,6 +10,8 @@
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
 
+
+
 # `Posts`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
@@ -21,6 +23,8 @@
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
   * `userId` references `users` table
+
+
 
 # `Likes`
 | Column name | Data type | Details |
@@ -34,6 +38,8 @@
   * `userId` references `users` table
   * `postId` references `posts` table
 
+
+
 # `Comments`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
@@ -45,6 +51,8 @@
 | updated_at  | Datetime  | not null |
   * `userId` references `users` table
   * `postId` references `posts` table
+
+
 
 # `Followers`
 | Column name | Data type | Details |
