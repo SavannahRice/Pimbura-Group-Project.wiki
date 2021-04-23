@@ -10,6 +10,17 @@
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
 
+# Posts
+| Column name | Data type | Details |
+| ----------- | --------- | ------- |
+| id          | Integer   | not null, primary key |
+| photoUrl    | String    | not null |
+| userId      | Integer   | not null |
+| caption     | String    | not null |
+| hashtagText | String    | not null |
+| created_at  | Datetime  | not null |
+| updated_at  | Datetime  | not null |
+
 
 
 
