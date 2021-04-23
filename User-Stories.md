@@ -37,9 +37,12 @@ pages to allow me to visit the site as a guest without signing up or logging in.
 ### Upload Images
 * As a logged in user, I want to be able to upload one image at a time.
   * I would like to include a caption with my images.
+  * When I upload I will be redirected to the home page / feed
+
 
 ### Delete Images
 * As a logged in user, I want to be able to delete my images.
+
 
 ### Like and comment on images
 * As a logged in user, I want to be able to like and comment on all images.
