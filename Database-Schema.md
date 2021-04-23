@@ -41,7 +41,7 @@
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | userId      | Integer   | not null, foreign key |
-| commentId   | Integer   | index, foreign key |
+| commentId   | Integer   | not null, index, foreign key |
   * `userId` references `users` table
   * `commentId` references `comments` table
   * Unique index on `[userId, commentId]`
