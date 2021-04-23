@@ -1,7 +1,7 @@
 [Database Diagram](https://app.quickdatabasediagrams.com/#/d/Mcr0il)
 
 
-# Users
+# `Users`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
@@ -10,7 +10,7 @@
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
 
-# Posts
+# `Posts`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
@@ -22,7 +22,7 @@
 | updated_at  | Datetime  | not null |
   * `userId` references `users` table
 
-# Likes
+# `Likes`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
@@ -34,7 +34,7 @@
   * `userId` references `users` table
   * `postId` references `posts` table
 
-# Comments
+# `Comments`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
@@ -46,17 +46,14 @@
   * `userId` references `users` table
   * `postId` references `posts` table
 
+# `Followers`
+| Column name | Data type | Details |
+| ----------- | --------- | ------- |
+| id          | Integer   | not null, primary key |
+| followingId | Integer   | not null , foreign key |
+| userId      | Integer   | not null, foreign key |
+| created_at  | Datetime  | not null |
+| updated_at  | Datetime  | not null |
+  * `userId` references `users` table
+  * `followingId` references `posts` table
 
-
-
-#Followers
-
-#Images
-
-#Likes
-
-#Comments
-
-#Bookmarks
-
-#Tags
