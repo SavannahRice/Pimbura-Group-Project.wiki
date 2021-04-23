@@ -20,6 +20,7 @@
 | hashtagText | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
+  * `userId` references `users` table
 
 # Likes
 | Column name | Data type | Details |
