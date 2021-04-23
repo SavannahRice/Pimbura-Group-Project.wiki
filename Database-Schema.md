@@ -26,17 +26,24 @@
 
 
 
-# `Likes`
+# `Likes_Posts`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | userId      | Integer   | not null, foreign key |
-| postId      | Integer   | index , foreign key |
-| commentId   | Integer   | index, foreign key |
+| postId      | Integer   | not null, index , foreign key |
   * `userId` references `users` table
   * `postId` references `posts` table
-  * `commentId` references `comments` table
   * Unique index on `[userId, postId]`
+
+# `Likes_Comments`
+| Column name | Data type | Details |
+| ----------- | --------- | ------- |
+| id          | Integer   | not null, primary key |
+| userId      | Integer   | not null, foreign key |
+| commentId   | Integer   | index, foreign key |
+  * `userId` references `users` table
+  * `commentId` references `comments` table
   * Unique index on `[userId, commentId]`
 
 
