@@ -71,5 +71,5 @@
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
   * `userId` references `users` table
-  * `followingId` references `posts` table
+  * `followingId` references `users` table
 
