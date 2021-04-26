@@ -7,6 +7,7 @@
 | id          | Integer   | not null, primary key |
 | username    | String    | not null |
 | email       | String    | not null, index, unique |
+| avatarUrl.  | String.   |          |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
   * index on `email, unique: true`
