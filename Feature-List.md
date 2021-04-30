@@ -6,9 +6,9 @@
 * Logged out users are directed to the login page.
 
 ## 2. Images
-* Users can like, comment, share (bonus), and save images. 
+* Users can like, comment, share (bonus), and save (bonus) images. 
 * Users can upload an image and caption as a post. 
-* Users can delete a photo they posted, and edit the photo's caption. 
+* Users can delete a photo they posted, and edit the photo's caption (bonus). 
 
 ## 3. Photo Feed
 * When a user clicks on a user's handle in the photo feed, they are redirected to that user's profile page.
