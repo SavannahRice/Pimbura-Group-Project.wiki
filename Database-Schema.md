@@ -7,7 +7,8 @@
 | id          | Integer   | not null, primary key |
 | username    | String    | not null |
 | email       | String    | not null,  unique |
-| avatarUrl.  | String   |          |
+| avatar_url  | String   |          |
+| hashed_password | String | not null|
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
 
@@ -17,13 +18,12 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| photoUrl    | String    | not null |
-| userId      | Integer   | not null, foreign key |
+| photo_url    | String    | not null |
+| user_id      | Integer   | not null, foreign key |
 | caption     | String    | not null |
-| hashtagText | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `Users` table
+  * `user_id` references `Users` table
 
 
 
@@ -31,20 +31,20 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| userId      | Integer   | not null, foreign key |
-| postId      | Integer   | not null,  foreign key |
-  * `userId` references `Users` table
-  * `postId` references `Posts` table
+| user_id      | Integer   | not null, foreign key |
+| post_id      | Integer   | not null,  foreign key |
+  * `user_id` references `Users` table
+  * `post_id` references `Posts` table
 
 
 # `CommentLikes`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| userId      | Integer   | not null, foreign key |
-| commentId   | Integer   | not null,  foreign key |
-  * `userId` references `Users` table
-  * `commentId` references `Comments` table
+| user_id      | Integer   | not null, foreign key |
+| comment_id   | Integer   | not null,  foreign key |
+  * `user_id` references `Users` table
+  * `comment_id` references `Comments` table
  
 
 
@@ -53,13 +53,13 @@
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
-| postId      | Integer   | not null , foreign key |
-| userId      | Integer   | not null, foreign key |
+| post_id      | Integer   | not null , foreign key |
+| user_id      | Integer   | not null, foreign key |
 | comment     | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `Users` table
-  * `postId` references `Posts` table
+  * `user_id` references `Users` table
+  * `post_id` references `Posts` table
 
 
 
