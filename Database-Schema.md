@@ -6,11 +6,11 @@
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | username    | String    | not null |
-| email       | String    | not null, index, unique |
-| avatarUrl.  | String.   |          |
+| email       | String    | not null,  unique |
+| avatarUrl.  | String   |          |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * index on `email, unique: true`
+
 
 
 # `Posts`
@@ -23,29 +23,29 @@
 | hashtagText | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `users` table
+  * `userId` references `Users` table
 
 
 
-# `Likes_Posts`
+# `PostLikes`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | userId      | Integer   | not null, foreign key |
-| postId      | Integer   | not null, index , foreign key |
-  * `userId` references `users` table
-  * `postId` references `posts` table
-  * Unique index on `[userId, postId]`
+| postId      | Integer   | not null,  foreign key |
+  * `userId` references `Users` table
+  * `postId` references `Posts` table
 
-# `Likes_Comments`
+
+# `CommentLikes`
 | Column name | Data type | Details |
 | ----------- | --------- | ------- |
 | id          | Integer   | not null, primary key |
 | userId      | Integer   | not null, foreign key |
-| commentId   | Integer   | not null, index, foreign key |
-  * `userId` references `users` table
-  * `commentId` references `comments` table
-  * Unique index on `[userId, commentId]`
+| commentId   | Integer   | not null,  foreign key |
+  * `userId` references `Users` table
+  * `commentId` references `Comments` table
+ 
 
 
 
@@ -58,8 +58,8 @@
 | comment     | String    | not null |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `users` table
-  * `postId` references `posts` table
+  * `userId` references `Users` table
+  * `postId` references `Posts` table
 
 
 
@@ -71,6 +71,6 @@
 | userId      | Integer   | not null, foreign key |
 | created_at  | Datetime  | not null |
 | updated_at  | Datetime  | not null |
-  * `userId` references `users` table
-  * `followingId` references `users` table
+  * `userId` references `Users` table
+  * `followingId` references `Users` table
 
